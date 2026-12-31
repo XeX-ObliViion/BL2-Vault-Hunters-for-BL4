@@ -4,6 +4,8 @@ This mod brings Maya, Axton, Salvador, Zer0, Gaige and Krieg from Borderlands 2 
 
 Each returning hunter has their BL2 body, heads, skins and voice, three action-skill choices, three full skill trees combining familiar BL2 skills with new ones, and their own class mods in the game's loot pools. The characters use BL4's movement and controls.
 
+**Questions, bug reports or just want to talk Borderlands modding? Join the Discord:** https://discord.gg/mZyF4aeKq
+
 ## Meet the six hunters
 
 - **Maya** - Control the battlefield with Phaselock, turn an enemy against its allies with Thoughtlock, or open a damaging rift with Phasebreach.
@@ -57,7 +59,7 @@ Please do not share the locally generated game content, even with another player
 This package contains executable modding tools and a game SDK loader. Security software may flag those files. A warning is not proof of a false positive. Check the download source, review NOTICE.txt and the included tool sources/links, and scan the archive. Do not disable your antivirus as a blanket fix. If a warning remains, stop and report the exact detection and tool name so it can be investigated.
 
 **Setup stopped or the window was closed.**
-Run BL2 Hunters.cmd again using the same extracted folder and workspace. Setup can resume completed, verified stages. Read the reported error first, and make sure both games are installed, BL4 is closed, enough disk space is available and the first Oodle download can finish. If it still fails, report the failed step and a redacted setup log; remove account names, personal paths and save data before sharing logs.
+Run BL2 Hunters.cmd again using the same extracted folder and workspace. Setup can resume completed, verified stages. Read the reported error first, and make sure both games are installed, BL4 is closed, enough disk space is available and the first Oodle download can finish. If it still fails, report the failed step and a redacted setup log here or on [Discord](https://discord.gg/mZyF4aeKq); remove account names, personal paths and save data before sharing logs.
 
 **Steam updated my game. Can I keep playing?**
 The tested Steam builds are listed above. The mod was made for one exact game build, and the setup stops on any other. Back up your saves, keep the old mod files, and wait for a compatible release. Do not load these additional classes unmodded while waiting.
