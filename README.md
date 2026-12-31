@@ -23,24 +23,28 @@ Each returning hunter has their BL2 body, heads, skins and voice, three action-s
 - An internet connection for the first setup, when the compression library is needed.
 - Single-player play. English is the only tested language.
 
-The download is about 58 MB. It includes the installer, its source code, tools and data lists; it does not contain the games' models, textures, sounds or animations. It does contain BL2 skill, class-mod and skin names, descriptions and numerical data. The installer reads your own Borderlands 2 and Borderlands 4 installations and builds the playable content on your PC. You do not need to install Blender, Unreal Engine, .NET or Python separately.
+The download is about 61 MB. It includes the installer, its source code, tools and data lists; it does not contain the games' models, textures, sounds or animations. It does contain BL2 skill, class-mod and skin names, descriptions and numerical data. The installer reads your own Borderlands 2 and Borderlands 4 installations and builds the playable content on your PC. You do not need to install Blender, Unreal Engine, .NET or Python separately.
 
 ## Installation
 
 1. Back up your Borderlands 4 saves to a separate location before doing anything else.
 1. Download the ZIP from the [Releases](../../releases) page, not the green Code button.
 1. Extract the entire ZIP to a folder outside both game installations. Do not drop the ZIP straight into a game folder.
-1. Close Borderlands 4. Double-click BL2 Hunters.cmd and press Enter.
-1. Let setup detect both Steam games, prepare the mod and install it. If a game is not detected, enter that game's install folder in the included settings.txt and run the installer again.
+1. Close Borderlands 4. Double-click BL2 Hunters.cmd. A window opens; tick the hunters you want, all six or only some.
+1. Press Install. Setup detects both Steam games, prepares the mod and installs it. If a game is not detected, press Change beside it and pick its folder.
 1. Wait until setup reports a successful installation, then start Borderlands 4 through Steam and create a new character using one of the additional class choices.
 
-A build on the development PC (16 threads, 32 GB RAM) takes about 55 minutes; other PCs may take longer. Do not start BL4 while setup is working. Keep the installer folder and its build workspace until you have uninstalled the mod. The installer includes the BL4 mod loader; you do not need a separate manual SDK installation for this package.
+A build on the development PC (16 threads, 32 GB RAM) takes about 55 minutes for all six hunters and about 17 for two; other PCs may take longer. Do not start BL4 while setup is working. Keep the installer folder and its build workspace until you have uninstalled the mod. The installer includes the BL4 mod loader; you do not need a separate manual SDK installation for this package.
 
 **Important about the first internet connection:** retoc downloads the Oodle compression library from a public GitHub repository when the library is first required. Oodle itself is not in the ZIP. This download is required for processing the game files; this is not an update service. The installer has no automatic updater and is not intended to make any other internet requests.
 
+## Changing your choice
+
+Start BL2 Hunters.cmd again, tick every hunter you want, including the ones you already have, and press Install again. The new selection replaces the installed one. Your saves are not touched, but do not load a save of a hunter you left out.
+
 ## Uninstalling
 
-Back up your saves and close BL4. Start BL2 Hunters.cmd again and choose option 2. The installer removes its managed mod files. The shared mod loader remains installed since other mods may need it.
+Back up your saves and close BL4. Start BL2 Hunters.cmd again and press Uninstall. The installer removes its managed mod files. The shared mod loader remains installed since other mods may need it.
 
 **Do not try to load a save belonging to one of these six hunters without the mod installed.** These are additional class identities and the unmodified game cannot load them correctly. Keep separate backups of those characters, including before any game or mod update. Use a stock character if you want to play without the mod.
 
@@ -59,7 +63,7 @@ Please do not share the locally generated game content, even with another player
 This package contains executable modding tools and a game SDK loader. Security software may flag those files. A warning is not proof of a false positive. Check the download source, review NOTICE.txt and the included tool sources/links, and scan the archive. Do not disable your antivirus as a blanket fix. If a warning remains, stop and report the exact detection and tool name so it can be investigated.
 
 **Setup stopped or the window was closed.**
-Run BL2 Hunters.cmd again using the same extracted folder and workspace. Setup can resume completed, verified stages. Read the reported error first, and make sure both games are installed, BL4 is closed, enough disk space is available and the first Oodle download can finish. If it still fails, report the failed step and a redacted setup log here or on [Discord](https://discord.gg/Es9pqAknuV); remove account names, personal paths and save data before sharing logs.
+Start BL2 Hunters.cmd again from the same extracted folder and press Install. Setup can resume completed, verified stages. Read the reported error first, and make sure both games are installed, BL4 is closed, enough disk space is available and the first Oodle download can finish. If it still fails, report the failed step and a redacted setup log here or on [Discord](https://discord.gg/Es9pqAknuV); remove account names, personal paths and save data before sharing logs.
 
 **Steam updated my game. Can I keep playing?**
 The tested Steam builds are listed above. The mod was made for one exact game build, and the setup stops on any other. Back up your saves, keep the old mod files, and wait for a compatible release. Do not load these additional classes unmodded while waiting.
