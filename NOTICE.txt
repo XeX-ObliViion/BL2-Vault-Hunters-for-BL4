@@ -1,0 +1,27 @@
+BL2 Vault Hunters for BL4
+A free fan project, not made or approved by Gearbox or 2K. Borderlands and its characters belong to their owners.
+
+This package holds program code and lists. It holds no models, textures, sounds, animations or other files of the games.
+Those are made on your own PC from your own copies of Borderlands 2 and Borderlands 4. Do not share the finished files.
+
+Licence: GNU General Public License, version 3 or later (LICENSE.txt). You may change and pass on this package under the same licence.
+
+Code from others
+- bl2-to-bl4/mod/bl2_hunters/loader.py is based on imported_package_loader.py from Squ1ggs' BL4 Character Swapper
+  (GPL-3.0-or-later, https://github.com/Squ1ggs/Bl4SDKmods), changed for this project in December 2026.
+- bl2-sod2/tools/bl2upk.py unpacks BL2 files with the algorithm of lzokay (MIT, https://github.com/AxioDL/lzokay).
+
+Free programs in this package, unchanged unless said, each under its own licence (texts lie beside them):
+- python\             Python 3.13, NumPy and Pillow (PSF, BSD and MIT-CMU licences), without tests and Tk. https://www.python.org
+- tools\umodel        UE Viewer by Konstantin Nosov (MIT). https://www.gildor.org/en/projects/umodel
+- tools\vgmstream     vgmstream (ISC, see COPYING) with FFmpeg libraries (LGPL). https://github.com/vgmstream/vgmstream
+- tools\retoc         retoc, Copyright (c) 2025 Truman Kilen and Archengius (MIT). https://github.com/trumank/retoc
+- tools\repak         repak, Copyright 2024 Truman Kilen, spuds (MIT or Apache-2.0). https://github.com/trumank/repak
+- tools\uextract      uextract from bl4 (BSD-2-Clause). https://github.com/monokrome/bl4
+- tools\parser        NcsParser (AGPL-3.0), a separate program. Source: https://github.com/Cr4nkSt4r/Borderlands-4.NcsParser
+- sdk\                Oak 2 Mod Manager 0.3 with unrealsdk (LGPL-3.0). https://github.com/bl-sdk/oak2-mod-manager
+                      Its three archives lie unpacked in sdk_archives\; the setup packs them again, contents unchanged.
+repak and uextract were built from their published source; only the folder name of the build PC inside them was blanked out.
+Not included: Oodle. retoc fetches that library by itself at the first start and the setup puts it beside the parser.
+
+Made with the help of AI assistants.
