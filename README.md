@@ -36,7 +36,17 @@ The download is about 61 MB. It includes the installer, its source code, tools a
 
 A build on the development PC (16 threads, 32 GB RAM) takes about 55 minutes for all six hunters and about 17 for two; other PCs may take longer. Do not start BL4 while setup is working. Keep the installer folder and its build workspace until you have uninstalled the mod. The installer includes the BL4 mod loader; you do not need a separate manual SDK installation for this package.
 
-**Important about the first internet connection:** retoc downloads the Oodle compression library from a public GitHub repository when the library is first required. Oodle itself is not in the ZIP. This download is required for processing the game files; this is not an update service. The installer has no automatic updater and is not intended to make any other internet requests.
+**Important about the first internet connection:** retoc downloads the Oodle compression library from a public GitHub repository when the library is first required. Oodle itself is not in the ZIP. This download is required for processing the game files; this is not an update service. The mod does not update itself, and the installer is not intended to make any other internet requests.
+
+## Updating
+
+Already have 1.0.0, 1.0.1 or 1.1.0 installed? You do not need to run the whole setup again.
+
+1. Download the small Update ZIP from the [Releases](../../releases) page and extract it outside the game.
+1. Close Borderlands 4 and the setup window.
+1. Double-click BL2 Vault Hunters Update.cmd and press Update. If it asks for a folder, pick the build folder from your first setup (usually BL2HuntersBuild).
+
+Only the mod's scripts change. Your saves and your choice of hunters stay as they are. If the update is interrupted, run it again before you play. Installing again with an older package puts the older scripts back.
 
 ## Changing your choice
 
